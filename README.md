@@ -178,3 +178,7 @@ endmodule
 ## Results
 Successfully designed and simulated a Booth Multiplier in Verilog.
 Performed signed multiplication efficiently.
+
+
+
+
